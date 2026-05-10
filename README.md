@@ -1,6 +1,6 @@
 # Hi, I'm Buse Yeşil 👋
 
-💻 Junior .NET Developer  
+💻 .NET Developer  
 🌸 Passionate about software development and continuous learning  
 📚 Focused on ASP.NET Core, MVC and SQL technologies  
 🌍 Improving my English speaking skills  
