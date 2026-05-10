@@ -16,21 +16,14 @@
 
 ---
 
-## 📌 Featured Projects
-
-📚 BookStore Platform  
-🍽️ Yummy Atelier  
-🌍 Travel & Vacation Blog  
-👩‍💻 Personal Portfolio Website
 
 ---
 
 ## 🌱 Currently Learning
 
-- ASP.NET Core
-- Web API
-- Docker
-- Azure Fundamentals
+- ASP.NET Core Web API
+- Clean Code Principles
+- English Speaking
 
 ---
 
